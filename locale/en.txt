@@ -1,0 +1,30 @@
+#: locale=en
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_6679BED9_68C0_19B5_41B5_BA876524BE75.text = Open Plot
+
+## Media
+
+### Image
+imlevel_6732FF71_68C0_7775_41CD_E1546B67E6A0.url = media/panorama_C28F5CB1_C813_CB51_41E1_BF74E3B22DEE_HS_gx333oxc_en.webp
+
+### Title
+panorama_C28F5CB1_C813_CB51_41E1_BF74E3B22DEE.label = real
+panorama_C41139D0_C813_CD2F_41C8_749787CC8E1B.label = real +3d mode
+
+## Skin
+
+### Button
+Button_C41527E8_C814_C4FF_41E0_0FFBEE113354_mobile.label =  Praposed 3d model 
+Button_C41527E8_C814_C4FF_41E0_0FFBEE113354.label =  Praposed 3d model 
+Button_C72DCDA8_C815_C57F_41E2_B3F2443F984C.label = Orignal 360 view 
+Button_C72DCDA8_C815_C57F_41E2_B3F2443F984C_mobile.label = Orignal 360 view 
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 3
